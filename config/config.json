@@ -1,0 +1,38 @@
+{
+  "erpnext": {
+    "timeout": 30
+  },
+  "permissions": {
+    "doctypes": {
+      "Customer": {
+        "read": true,
+        "create": true,
+        "update": true,
+        "delete": false,
+        "allowed_fields": [],
+        "restricted_fields": []
+      }
+    },
+    "default": {
+      "read": true,
+      "create": true,
+      "update": false,
+      "delete": false
+    }
+  },
+  "audit": {
+    "enabled": true,
+    "log_file": "logs/audit.log",
+    "log_level": "INFO"
+  },
+  "rate_limiting": {
+    "enabled": true,
+    "requests_per_minute": 60,
+    "requests_per_hour": 1000
+  },
+  "cache": {
+    "enabled": true,
+    "ttl": 300,
+    "max_size": 1000
+  }
+}
